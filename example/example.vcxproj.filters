@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<ItemGroup>
+		<ClCompile Include="src\ofApp.cpp">
+			<Filter>src</Filter>
+		</ClCompile>
+		<ClCompile Include="src\main.cpp">
+			<Filter>src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\src\ofx3DGS.cpp">
+			<Filter>addons\ofx3DGS\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\src\ply.cpp">
+			<Filter>addons\ofx3DGS\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\src\WalkCamera.cpp">
+			<Filter>addons\ofx3DGS\src</Filter>
+		</ClCompile>
+	</ItemGroup>
+	<ItemGroup>
+		<Filter Include="src">
+			<UniqueIdentifier>{d8376475-7454-4a24-b08a-aac121d3ad6f}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons">
+			<UniqueIdentifier>{4EEF6BBA--3B8-A-42-58-A-559-8CE047370454}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofx3DGS">
+			<UniqueIdentifier>{B7327F43--DEA-E-48-B4-A-566-53C78B4C6CCA}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofx3DGS\src">
+			<UniqueIdentifier>{85A4B583--BB0-8-4D-86-9-DF6-A0F383123BA9}</UniqueIdentifier>
+		</Filter>
+	</ItemGroup>
+	<ItemGroup>
+		<ClInclude Include="src\ofApp.h">
+			<Filter>src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\src\ofx3DGS.h">
+			<Filter>addons\ofx3DGS\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\src\ply.h">
+			<Filter>addons\ofx3DGS\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\src\WalkCamera.h">
+			<Filter>addons\ofx3DGS\src</Filter>
+		</ClInclude>
+	</ItemGroup>
+	<ItemGroup>
+		<ResourceCompile Include="icon.rc" />
+	</ItemGroup>
+</Project>
